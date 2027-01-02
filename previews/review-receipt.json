@@ -1,0 +1,125 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.9890673756599426,
+      0.7316141724586487,
+      0.34128230810165405
+    ],
+    "bounds_min": [
+      -0.9984263181686401,
+      -0.7386236786842346,
+      -0.3435061275959015
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 3.6198370456695557,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      -0.004679471254348755,
+      -0.0035047531127929688,
+      -0.0011119097471237183
+    ],
+    "colors": "absent-renderer-default",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 23,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT5",
+    "normals": "authored",
+    "requested_camera_distance": 3.6198370456695557,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
+    "triangle_count": 125840,
+    "vertex_count": 105753,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 4270080,
+    "path": "\\\\?\\C:\\github\\poiesis\\colonial-barque-ship-1834\\dist\\colonial-barque-ship-1834.10d",
+    "sha256": "3257ee7cab83ea50ba6a9473d00fc4637824526ade800c569530baa4c8dbb910"
+  },
+  "textures": {
+    "asset_key": "outputs/colonial-barque-ship-1834.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\colonial-barque-ship-1834\\dist\\colonial-barque-ship-1834.hmc",
+    "hmc_sha256": "0f9c8d026c3143b17c5ef5b146a9244db2e49248e008cb033378ad5bbcf68a68",
+    "requested": 1,
+    "resident": 1
+  },
+  "views": [
+    {
+      "bytes": 746189,
+      "camera_distance_applied": 3.6198370456695557,
+      "camera_distance_requested": 3.6198370456695557,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        -0.004679471254348755,
+        -0.0035047531127929688,
+        -0.0011119097471237183
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 768,
+      "sha256": "83605c7a4ee5146b6709e1898068765a45abd017d505ec932db09bf422f1db71",
+      "width": 768
+    },
+    {
+      "bytes": 702822,
+      "camera_distance_applied": 3.6198370456695557,
+      "camera_distance_requested": 3.6198370456695557,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.004679471254348755,
+        -0.0035047531127929688,
+        -0.0011119097471237183
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 768,
+      "sha256": "8cf62e4c7ef14b43308e96c603908a7aafe82c52e472670960d67dd19f231bf3",
+      "width": 768
+    },
+    {
+      "bytes": 738393,
+      "camera_distance_applied": 3.6198370456695557,
+      "camera_distance_requested": 3.6198370456695557,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.004679471254348755,
+        -0.0035047531127929688,
+        -0.0011119097471237183
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 768,
+      "sha256": "5fd734cf160ea03700c16bf69a6e4eac10d263efb357def6bc8d89b45e380a0c",
+      "width": 768
+    }
+  ]
+}
